@@ -2,6 +2,11 @@
 
 **Live HR app:** https://interview-hr-web.vercel.app/
 
+**This PDF (preferred public links)**
+
+- https://interview-hr-web.vercel.app/technical-notes-agent.pdf
+- https://cdn.jsdelivr.net/gh/nhat8002nguyen/hr-interview-scoring-app@main/docs/technical-notes-agent.pdf
+
 **Related URLs**
 
 - Candidate app: https://interview-candidate-web.vercel.app/

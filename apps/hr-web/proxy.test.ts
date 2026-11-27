@@ -26,4 +26,10 @@ describe("proxy", () => {
       expect(res.headers.get("location")).toBeNull();
     }
   });
+
+  it("leaves the public technical notes PDF unguarded", () => {
+    const res = proxy(request("/technical-notes-agent.pdf"));
+    expect(res.status).toBe(200);
+    expect(res.headers.get("location")).toBeNull();
+  });
 });
